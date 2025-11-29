@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CatPhotoApp</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+    <h1>CatPhotoApp</h1>
+
+    <main>
+        <!-- Sección de fotos -->
+        <section>
+            <h2>Fotos de gatos</h2>
+            <p>
+                Haz clic aquí para ver más
+                <a href="https://freecatphotoapp.com" target="_blank">fotos de gatos</a>.
+            </p>
+
+            <a href="https://freecatphotoapp.com" target="_blank">
+                <img src="https://cdn.freecodecamp.org/curriculum/cat-photo-app/relaxing-cat.jpg"
+                    alt="Un gato naranja muy relajado acostado de espaldas.">
+            </a>
+        </section>
+
+        <!-- Sección de listas -->
+        <section>
+            <h2>Listas de gatos</h2>
+
+            <h3>Cosas que aman los gatos:</h3>
+            <ul>
+                <li>Atún</li>
+                <li>Juguetes con plumas</li>
+                <li>Cajas de cartón</li>
+            </ul>
+
+            <figure>
+                <img src="https://cdn.freecodecamp.org/curriculum/cat-photo-app/lasagna.jpg"
+                    alt="Un plato de lasaña con queso derretido.">
+                <figcaption>
+                    A los gatos les <em>encanta</em> la lasaña.
+                </figcaption>
+            </figure>
+
+            <h3>Las 3 cosas que más odian los gatos:</h3>
+            <ol>
+                <li>Ir al veterinario</li>
+                <li>Perros ruidosos</li>
+                <li>Agua fría</li>
+            </ol>
+
+            <figure>
+                <img src="https://cdn.freecodecamp.org/curriculum/cat-photo-app/cats.jpg"
+                    alt="Tres gatos mirando en la misma dirección.">
+                <figcaption>
+                    Los gatos <strong>no</strong> son fans de las sorpresas.
+                </figcaption>
+            </figure>
+        </section>
+
+        <!-- Sección de formulario -->
+        <section>
+            <h2>Formulario de gatos</h2>
+
+            <form action="https://freecatphotoapp.com/submit-cat-photo">
+                <!-- Radios -->
+                <fieldset>
+                    <legend>¿Tu gato es de interior o de exterior?</legend>
+
+                    <label>
+                        <input type="radio" name="interior-exterior" value="interior" checked>
+                        Interior
+                    </label>
+
+                    <label>
+                        <input type="radio" name="interior-exterior" value="exterior">
+                        Exterior
+                    </label>
+                </fieldset>
+
+                <!-- Checkboxes -->
+                <fieldset>
+                    <legend>¿Cómo es la personalidad de tu gato?</legend>
+
+                    <label>
+                        <input type="checkbox" name="personalidad" value="cariñoso" checked>
+                        Cariñoso
+                    </label>
+
+                    <label>
+                        <input type="checkbox" name="personalidad" value="jugueton">
+                        Juguetón
+                    </label>
+
+                    <label>
+                        <input type="checkbox" name="personalidad" value="perezoso">
+                        Perezoso
+                    </label>
+                </fieldset>
+
+                <!-- Input de texto -->
+                <label for="url-gato">URL de la foto de tu gato:</label>
+                <input id="url-gato" type="text" name="url-gato" placeholder="https://ejemplo.com/migato.jpg" required>
+
+                <button type="submit">Enviar foto 🐱</button>
+            </form>
+        </section>
+    </main>
+</body>
